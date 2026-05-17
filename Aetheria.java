@@ -329,7 +329,7 @@ public class Aetheria {
                     System.out.println("  >>> Você conseguiu desviar agilmente do ataque!");
                 }
             }else {
-                System.out.println("  >>>" + inimigo.nome + "não passou no teste de iniciativa.");
+                System.out.println("  >>>" + inimigo.nome + " não passou no teste de iniciativa.");
                 System.out.println("  >>> Não acertou o ataque!");
             }
             if (!jogador.estaVivo()) {
@@ -465,7 +465,7 @@ public class Aetheria {
         System.out.println("\nEscolhas de Diálogo do Jogador: ");
         System.out.println("[1 - Ideologia]: \"Enquanto eu estiver de pé, este refúgio não cairá. O senhor cuido do passado, deixe-me cuidar do futuro. Diga-me o que é necessário para purificar as raízes.\"");
         System.out.println("[2 - Inteligência]: \"A VOIDCorp despeja cloreto e metais pesados. Se eu fechar as válvulas do setor 4, a pressão da água limpa pode empurrar o lodo de volta?\"");
-        System.out.println("[3 - Alquimia]: \"A viscosidade da seiva indica uma contaminação por polímeros sintéticos. \nSe eu canalizar a energia residual dos geradores para o fechamento da válvula 4, posso neutralizar a toxicidade da água a tempo?\"");
+        System.out.println("[3 - Alquimia]: \"A viscosidade da seiva indica uma contaminação por polímeros sintéticos. \n                 Se eu canalizar a energia residual dos geradores para o fechamento da válvula 4, posso neutralizar a toxicidade da água a tempo?\"");
         System.out.println("[4 - Intimidação]: \"A VOIDCorp acha que pode sufocar a vida sem levar o troco? Vou descer até a fábrica e transform todo aquele metal em sucata antes que a última folha caia.\"");
         
         System.out.print("\nSua escolha: ");
@@ -549,11 +549,12 @@ public class Aetheria {
             case 3 -> {
                 System.out.println("\n[Beto, o Sucateiro]: (Abaixa a chave de fenda, pego de surpresa pelo elogio) \"Você... você notou? Ninguém nota as peças, só querem a sucata.");
                 System.out.println(" \nSe você entende de mecânica de sobrevivência, sabe que as coisas aqui embaixo estão mudando. \nO ar está mais pesado perto do ninho.\"");
-                System.out.println("\nBeto não foge e nem te dá um item pronto, mas ele oferece uma Troca Justa. \nEle se oferece para consertar ou reforçar um de seus itens (como o Cajado ou o Frasco) ");
-                System.out.println("\nusando a sucata dele em troca de você \"limpar o caminho\" para ele poder coletar mais lixo no setor à frente.");
+                System.out.println("\nBeto não foge e nem te dá um item pronto, mas ele oferece uma Troca Justa. \nEle se oferece usar a radiação de uma pedra que ira almentar sua vida");
+                System.out.println("\nem troca de você \"limpar o caminho\" para ele poder coletar mais lixo no setor à frente.");
                 jogador.maxHp += 20;
                 jogador.hp += 20;
-                System.out.println("\n[Beto, o Sucateiro:] Espere " + jogador.nome + ". Há algo que você precisa saber sobre o Peludo. Antes da explosão da VOIDCorp, Quentin Quantum mantinha laboratórios subterrâneos para testar a estabilidade do Vácuo líquido. O \"Peludo\" era um rato de laboratório comum, mas extremamente inteligente, que vivia nas paredes da central de descarte. Ele não era");
+                System.out.println("\n[Beto, o Sucateiro:] Espere " + jogador.nome + ". Há algo que você precisa saber sobre o Peludo. Antes da explosão da VOIDCorp, Quentin Quantum mantinha laboratórios subterrâneos para testar a estabilidade do Vácuo líquido.");
+                System.out.println("\nO \"Peludo\" era um rato de laboratório comum, mas extremamente inteligente, que vivia nas paredes da central de descarte. Ele não era");
                 System.out.println("uma cobaia oficial; era um sobrevivente que se alimentava dos restos de ração enriquecida que caíam das bandejas. No dia do desastre, quando os selos de contenção estouraram, uma onda");
                 System.out.println("de choque de Vácuo puro varreu as galerias inferiores. Enquanto os humanos foram fundidos às máquinas (criando os tecnorgânicos), o rato foi atingido por uma gota concentrada do mineral");
                 System.out.println("líquido enquanto tentava fugir por um cano de drenagem. O Vácuo não o matou. \nO mineral, que possui uma forma de consciência sombria, buscou um hospedeiro biológico para entender a \"dor\".");
